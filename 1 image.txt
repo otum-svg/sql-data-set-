@@ -1,0 +1,14 @@
++----------+------------+-----------+---------+---------+-------+-------+-------------+--------+----------+--------------+------------+------------+------------+----------+-----------------+
+| Order_Id | Order_Date | Ship_Mode | Segment | Country | City  | State | Postal_Code | Region | Category | Sub_Category | Product_Id | Cost_Price | List_Price | Quantity | Discount_Percent |
++----------+------------+-----------+---------+---------+-------+-------+-------------+--------+----------+--------------+------------+------------+------------+----------+-----------------+
+| 1        | 2020-01-01 | Standard  | Consumer| USA     | Los Angeles | California | 90001      | West   | Furniture| Chairs      | FUR-001   | 50.00     | 100.00    | 2        | 10.00           |
+| 2        | 2020-01-02 | Express   | Corporate| USA     | New York    | New York   | 10001      | East   | Office   | Pens        | OFF-002   | 5.00      | 10.00     | 5        | 5.00            |
+| 3        | 2020-01-03 | Standard  | Home    | USA     | Houston     | Texas      | 77001      | Central| Technology| Phones     | TEC-003   | 200.00    | 300.00    | 1        | 15.00           |
+| 4        | 2020-01-04 | Overnight | Consumer| USA     | Chicago     | Illinois   | 60601      | Central| Furniture| Tables     | FUR-004   | 150.00    | 250.00    | 3        | 20.00           |
+| 5        | 2020-01-05 | Standard  | Corporate| USA     | Miami       | Florida    | 33101      | South  | Office   | Binders    | OFF-005   | 10.00     | 15.00     | 10       | 0.00            |
+| 6        | 2020-01-06 | Express   | Home    | USA     | Seattle     | Washington | 98101      | West   | Technology| Laptops    | TEC-006   | 500.00    | 800.00    | 1        | 10.00           |
+| 7        | 2020-01-07 | Standard  | Consumer| USA     | Boston      | Massachusetts| 02101    | East   | Furniture| Desks      | FUR-007   | 300.00    | 500.00    | 2        | 5.00            |
+| 8        | 2020-01-08 | Overnight | Corporate| USA     | Denver      | Colorado   | 80201      | West   | Office   | Paper      | OFF-008   | 20.00     | 25.00     | 4        | 10.00           |
+| 9        | 2020-01-09 | Standard  | Home    | USA     | Atlanta     | Georgia    | 30301      | South  | Technology| Accessories| TEC-009   | 50.00     | 75.00     | 3        | 15.00           |
+| 10       | 2020-01-10 | Express   | Consumer| USA     | Phoenix     | Arizona    | 85001      | West   | Furniture| Bookcases  | FUR-010   | 200.00    | 350.00    | 1        | 20.00           |
++----------+------------+-----------+---------+---------+-------+-------+-------------+--------+----------+--------------+------------+------------+------------+----------+-----------------+
